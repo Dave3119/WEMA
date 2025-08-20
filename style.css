@@ -1,0 +1,22 @@
+#parent{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    background-image: url(happy-woman-calling-on-phone-standing-on-street-portrait-of-beautiful-smiling-female-in-stylish-clot.jpg);
+    background-size: cover;
+}
+#form{
+    height: 75%;
+    width: 50%;
+    margin-left: 120%;
+    margin-top: 15%;
+}
+input{
+    width: 100%;
+}
+button{
+    background-color: rgb(141, 33, 33);
+    border-radius: 20px;
+    width: 105%;
+    height: 40px;
+}
